@@ -1,0 +1,612 @@
+{
+  "articles": [
+    {
+      "id": "check-in-process",
+      "title": "Check-in & Keys",
+      "topic": "WELCOME",
+      "content": "# Check-in & Keys\n\nSelf check-in is available from 4:00 PM.\n\n### Entry Protocol\n- **Lockbox:** You'll find a coded lockbox next to the main door.\n- **Code:** Will be sent to you by message 24h before arrival.\n\n#### Steps:\n1. Enter the code.\n2. Press the side button.\n3. Collect the keys.\n\n> [!IMPORTANT]\n> If you arrive late at night, please be quiet to respect the neighborhood's peace."
+    },
+    {
+      "id": "wifi-access",
+      "title": "WiFi Network Access",
+      "topic": "CONNECTIVITY",
+      "content": "# WiFi Network Access\n\nEnjoy high-speed connection throughout the estate. The main network covers indoor areas and terraces near the house.\n\n### Connection Details\n- **NETWORK:** VillaDeAlba_Guest\n- **PASSWORD:** alba2024\n\n> [!TIP]\n> If working outdoors, the BBQ area has a dedicated repeater to ensure the best signal.\n\n\n## Related Questions\n- What is the WiFi password?\n- Is there internet in the pool area?\n- Where is the router located?"
+    }
+  ],
+  "turismo": {
+    "dining-recommendations": {
+      "title": "Restaurants & Bars",
+      "subtitle": "LOCAL GASTRONOMY OF MONTEFRÍO",
+      "items": [
+        {
+          "name": "Casa Jaime Restaurant",
+          "desc": "Traditional local cuisine with spectacular views. Table reservation recommended.",
+          "icon": "🍽️",
+          "map": "https://www.google.com/maps/search/?api=1&query=Restaurante+Casa+Jaime+Montefrio"
+        },
+        {
+          "name": "El Pregonero Restaurant",
+          "desc": "Located in Plaza de España. Typical Granada dishes and generous portions.",
+          "icon": "🍴",
+          "map": "https://www.google.com/maps/search/?api=1&query=Restaurante+El+Pregonero+Montefrio"
+        },
+        {
+          "name": "El Titi Bar",
+          "desc": "Ideal for tapas with an authentic local atmosphere in the center. Calle Baja, 103.",
+          "icon": "🍺",
+          "map": "https://www.google.com/maps/search/?api=1&query=Bar+El+Titi+Montefrio"
+        },
+        {
+          "name": "El Cruce Bar",
+          "desc": "Homemade cooking and generous portions to share with family. Calle La Redonda s/n.",
+          "icon": "🍲",
+          "map": "https://www.google.com/maps/search/?api=1&query=Bar+El+Cruce+Montefrio"
+        }
+      ]
+    },
+    "local-services-and-shops": {
+      "title": "Supermarkets & Shops",
+      "subtitle": "BASIC SHOPPING & PRODUCTS",
+      "items": [
+        {
+          "name": "Supermercado Covirán",
+          "desc": "Practical supermarket for basic daily shopping. In the town center.",
+          "icon": "🛒",
+          "map": "https://www.google.com/maps/search/?api=1&query=Supermercado+Coviran+Montefrio"
+        },
+        {
+          "name": "Supermercado Ekomax",
+          "desc": "Useful option for more complete shopping, with a wide variety of products.",
+          "icon": "🛍️",
+          "map": "https://www.google.com/maps/search/?api=1&query=Supermercado+Ekomax+Montefrio"
+        },
+        {
+          "name": "Supermercado Día",
+          "desc": "Large and well-known supermarket, recommended for bulk shopping.",
+          "icon": "🏪",
+          "map": "https://www.google.com/maps/search/?api=1&query=Supermercado+Dia+Montefrio"
+        },
+        {
+          "name": "Quesería Montefrieño",
+          "desc": "Find extra virgin olive oil and the award-winning Montefrío Cheese directly from the factory.",
+          "icon": "🧀",
+          "map": "https://www.google.com/maps/search/?api=1&query=Queseria+Montefrieno+Montefrio"
+        },
+        {
+          "name": "Carnicería Maribel",
+          "desc": "Excellent quality fresh meats and own preparations on Calle Alta.",
+          "icon": "🥩",
+          "map": "https://www.google.com/maps/search/?api=1&query=Carniceria+Maribel+Montefrio"
+        },
+        {
+          "name": "Carnicería Granaíno",
+          "desc": "Selected meats and traditional meat products with the usual flavor.",
+          "icon": "🥓",
+          "map": "https://www.google.com/maps/search/?api=1&query=Carniceria+Granaino+Montefrio"
+        }
+      ]
+    },
+    "montefrio-monuments": {
+      "type": "immersive",
+      "title": "Monuments",
+      "subtitle": "HISTORICAL HERITAGE",
+      "banner": {
+        "title": "Echoes of Montefrío",
+        "subtitle": "Discover the hidden history",
+        "desc": "Explore Montefrío through an incredible graphic novel that revives the history of our town.",
+        "link": "/pdfs/Echoes_of_Montefrío.pdf"
+      },
+      "items": [
+        {
+          "name": "Villa Church",
+          "desc": "An imposing Gothic-Renaissance church built on the former Nasrid fortress. It dominates the horizon from the rocky cliff, offering a speechless panoramic view.",
+          "image": "/images/la villa.JPG",
+          "map": "https://www.google.com/maps/search/?api=1&query=Iglesia+de+la+Villa+Montefrio"
+        },
+        {
+          "name": "Incarnation Church",
+          "desc": "Inspired by Rome's Pantheon, this bold Spanish Neoclassical masterpiece impresses with its titanic circular dome. It is the symbol of Montefrío.",
+          "image": "/images/Iglesia de la Encarnacion de Montefrio vista desde el Castillo de la Villa.jpg",
+          "map": "https://www.google.com/maps/search/?api=1&query=Iglesia+de+la+Encarnacion+Montefrio"
+        },
+        {
+          "name": "San Antonio Convent",
+          "desc": "An 18th-century Baroque haven of peace. Its stone portals house one of the most serene cloisters in the region. Vistas are pure privilege.",
+          "image": "/images/conventosanantonio.jpg",
+          "map": "https://www.google.com/maps/search/?api=1&query=Convento+de+San+Antonio+Montefrio"
+        },
+        {
+          "name": "El Pósito",
+          "desc": "Majestic Neolithic building that for centuries was the royal granary. Today a cultural center, it preserves all its 18th-century nobility.",
+          "image": "/images/POSITO-DE-MONTEFRIO.jpg",
+          "map": "https://www.google.com/maps/search/?api=1&query=El+Posito+Montefrio"
+        },
+        {
+          "name": "House of Trades",
+          "desc": "A 16th-century noble house that was once the heart of local artisanal life. An architectural time capsule of Montefrío's guilds.",
+          "image": "/images/casa-de-los-oficios.jpg"
+        }
+      ]
+    },
+    "viewpoints": {
+      "type": "immersive",
+      "title": "Viewpoints",
+      "subtitle": "PANORAMIC VISTAS",
+      "items": [
+        {
+          "name": "National Geographic Viewpoint",
+          "desc": "The iconic view of Montefrío that put the town on the international map. A cinematic perspective.",
+          "image": "/images/Miradornationalgeo.jpg",
+          "map": "https://www.google.com/maps/search/?api=1&query=Mirador+National+Geographic+Montefrio"
+        },
+        {
+          "name": "Francisco Adamuz Viewpoint",
+          "desc": "Frontal views from El Calvario, including access to a unique cave house and a historic perspective.",
+          "image": "/images/miradosfranciscoadmauz.jpg",
+          "map": "https://www.google.com/maps/search/?api=1&query=Mirador+Francisco+Adamuz+Montefrio"
+        },
+        {
+          "name": "Arrabal Viewpoint",
+          "desc": "Unique perspective of the aligned churches from the pedestrian access to the Villa. Ideal for medieval essence.",
+          "image": "/images/foto-13-mirador-del-Arrabal.jpg",
+          "map": "https://www.google.com/maps/search/?api=1&query=Mirador+del+Arrabal+Montefrio"
+        },
+        {
+          "name": "Panoramic Viewpoint",
+          "desc": "Near the water tanks, it offers the most complete panorama of the historic center and olive fields.",
+          "image": "/images/foto-13-mirador-panoramico.jpg",
+          "map": "https://www.google.com/maps/search/?api=1&query=Mirador+Panoramico+Montefrio"
+        },
+        {
+          "name": "Convent Square Viewpoint",
+          "desc": "Privileged spot to watch sunsets by San Antonio. A romantic and quiet corner.",
+          "image": "/images/miradorplacetadelconvento.jpg",
+          "map": "https://www.google.com/maps/search/?api=1&query=Mirador+Placeta+del+Convento+Montefrio"
+        }
+      ]
+    },
+    "hiking-routes": {
+      "type": "natural",
+      "title": "Hiking",
+      "subtitle": "NATURE EXPERIENCES",
+      "items": [
+        {
+          "id": "arroyo-molinos",
+          "name": "Arroyo de los Molinos",
+          "full": "PR-A 246 Arroyo de los Molinos",
+          "time": "4:30h",
+          "dist": "13.63 KM",
+          "diff": "MEDIUM",
+          "image": "/images/rutamolinos.jpg",
+          "wikiloc": "https://loc.wiki/t/44586899?wa=sc",
+          "desc": "Explore a magical valley where water is the protagonist. Waterfalls and old flour mills await you.",
+          "highlight": "Ideal for water lovers"
+        },
+        {
+          "id": "ruta-miradores",
+          "name": "Viewpoints Route",
+          "full": "Montefrío Viewpoints Route",
+          "time": "2:00h",
+          "dist": "4.68 KM",
+          "diff": "LOW",
+          "image": "/images/rutamiradores.jpeg",
+          "wikiloc": "https://loc.wiki/t/109729597?wa=sc",
+          "desc": "A panoramic route designed to see Montefrío from all its iconic angles. Perfect for photography.",
+          "highlight": "360º views of the Villa"
+        },
+        {
+          "id": "cazuela-atalaya",
+          "name": "Cazuela-Atalaya",
+          "full": "Cazuela-Atalaya Natural Route",
+          "time": "3:30h",
+          "dist": "13.97 KM",
+          "diff": "MEDIUM",
+          "image": "/images/rutacazuelaatalaya.jpg",
+          "wikiloc": "https://loc.wiki/t/45341326?wa=sc",
+          "desc": "Feel the history under your feet as you ascend to the old defensive tower.",
+          "highlight": "History and Geology"
+        },
+        {
+          "id": "encina-inquisicion",
+          "name": "Inquisition Oak",
+          "full": "Inquisition Oak Route",
+          "time": "4:45h",
+          "dist": "15.22 KM",
+          "diff": "MEDIUM",
+          "image": "/images/rutaencinadelainquisicion.jpg",
+          "wikiloc": "https://loc.wiki/t/45341696?wa=sc",
+          "desc": "Walk through Andalusian meadows to find the centennial oak tree. Breathe pure mountain air.",
+          "highlight": "Pure nature"
+        }
+      ]
+    },
+    "nearby-activities": {
+      "type": "activities",
+      "title": "Nearby Activities",
+      "subtitle": "EXCURSIONS & GETAWAYS",
+      "intro": "Fascinating destinations and unique experiences located just a short drive from our villa.",
+      "banner": {
+        "title": "ALBA'S ADVENTURE",
+        "subtitle": "✦ EXCLUSIVE COMIC",
+        "desc": "Follow Alba on her epic journey through the most magical corners of our land.",
+        "link": "/pdfs/Alba_s_Grand_Adventure.pdf",
+        "cover": "/images/portadagranaventura.JPG"
+      },
+      "items": [
+        {
+          "id": "pena-gitanos",
+          "name": "Peñas de los Gitanos",
+          "image": "/images/penas_gitanos.jpg",
+          "essence": {
+            "color": "#8d6e63",
+            "gradient": "linear-gradient(135deg, #5d4037 0%, #8d6e63 100%)",
+            "icon": "mountain"
+          },
+          "details": {
+            "summary": "A spectacular natural and archaeological site housing dolmens and remains from the Neolithic to the Middle Ages.",
+            "distance": "10 MIN",
+            "duration": "2-3 HOURS",
+            "whatToSee": "Megalithic dolmens, Visigothic necropolis, and prehistoric settlements.",
+            "recom": "Booking in advance is mandatory: <b>+34 628 305 337</b>. Wear comfortable shoes!"
+          }
+        },
+        {
+          "id": "granada-alhambra",
+          "name": "Granada & The Alhambra",
+          "image": "/images/granada_alhambra.jpg",
+          "essence": {
+            "color": "#c62828",
+            "gradient": "linear-gradient(135deg, #b71c1c 0%, #ef5350 100%)",
+            "icon": "landmark"
+          },
+          "details": {
+            "summary": "The jewel of Andalusia. A vibrant city at the foot of Sierra Nevada with Spain's most visited monument.",
+            "distance": "1 HOUR",
+            "duration": "FULL DAY",
+            "whatToSee": "Nasrid Palaces, Generalife, Albaicín neighborhood, and the Cathedral.",
+            "recom": "BOOK MANDATORY weeks or months in advance for the Alhambra on their official website."
+          }
+        },
+        {
+          "id": "alcala-mota",
+          "name": "Alcalá la Real",
+          "image": "/images/alcala_mota.jpg",
+          "essence": {
+            "color": "#455a64",
+            "gradient": "linear-gradient(135deg, #263238 0%, #607d8b 100%)",
+            "icon": "castle"
+          },
+          "details": {
+            "summary": "Border city dominated by the imposing Mota Fortress, key in the history of the Reconquista.",
+            "distance": "25 MIN",
+            "duration": "HALF DAY",
+            "whatToSee": "The impressive Mota Fortress, Major Abbey Church, and underground tunnels.",
+            "recom": "We strongly recommend the audio-guided tour to not miss any historical detail."
+          }
+        },
+        {
+          "id": "priego-cordoba",
+          "name": "Priego de Córdoba",
+          "image": "/images/priego_cordoba.webp",
+          "essence": {
+            "color": "#1976d2",
+            "gradient": "linear-gradient(135deg, #0d47a1 0%, #42a5f5 100%)",
+            "icon": "droplets"
+          },
+          "details": {
+            "summary": "White Andalusian village known for its dazzling Baroque architecture and flowery streets.",
+            "distance": "35 MIN",
+            "duration": "HALF DAY",
+            "whatToSee": "Villa District, King's Fountain with 139 spouts, and Adarve Balcony.",
+            "recom": "Try the local olive oil, recognized as one of the best in the world."
+          }
+        },
+        {
+          "id": "alhama-granada",
+          "name": "Alhama de Granada",
+          "image": "/images/alhama_tajos.jpg",
+          "essence": {
+            "color": "#2e7d32",
+            "gradient": "linear-gradient(135deg, #1b5e20 0%, #4caf50 100%)",
+            "icon": "waves"
+          },
+          "details": {
+            "summary": "Birthplace of civilizations known for its vertical cliffs and healing thermal waters.",
+            "distance": "50 MIN",
+            "duration": "FULL DAY",
+            "whatToSee": "Spectacular natural cliffs, Arab baths spa, and the Path of the Angels.",
+            "recom": "If you wish to use the spa, check schedules and book in advance."
+          }
+        }
+      ]
+    }
+  },
+  "interior": {
+    "title": "Interior",
+    "subtitle": "Every corner designed for comfort,\nwhere rest and home meet.",
+    "sections": {
+      "salon": {
+        "title": "Living-Dining Room",
+        "desc": "A spacious, bright, and cozy space to gather around the fireplace. The heart of the house.",
+        "details": [
+          {
+            "icon": "🛋️",
+            "text": "Sofas and large lounge area"
+          },
+          {
+            "icon": "🔥",
+            "text": "Wood-burning fireplace for special nights"
+          },
+          {
+            "icon": "📺",
+            "text": "Large format TV with Netflix"
+          },
+          {
+            "icon": "🍽️",
+            "text": "Dining area for up to 16 people"
+          }
+        ]
+      },
+      "cocina": {
+        "title": "Kitchen",
+        "desc": "Fully equipped kitchen with everything needed to prepare anything from breakfast to a big family dinner.",
+        "details": [
+          {
+            "icon": "🍳",
+            "text": "Stovetop, oven, and microwave"
+          },
+          {
+            "icon": "🧊",
+            "text": "Large fridge and freezer"
+          },
+          {
+            "icon": "☕",
+            "text": "Coffee maker and full kitchenware"
+          },
+          {
+            "icon": "🍶",
+            "text": "Dishwasher and cooking utensils"
+          }
+        ]
+      },
+      "dormitorios": {
+        "title": "Bedrooms",
+        "desc": "8 comfortable and well-equipped bedrooms so each guest can rest as if at home.",
+        "details": [
+          {
+            "icon": "🛏️",
+            "text": "8 rooms, up to 16 people"
+          },
+          {
+            "icon": "📺",
+            "text": "Private TV in each room"
+          },
+          {
+            "icon": "❄️",
+            "text": "Individual climate control"
+          },
+          {
+            "icon": "🪟",
+            "text": "Bed linens and towels included"
+          }
+        ]
+      },
+      "banos": {
+        "title": "Bathrooms",
+        "desc": "Modern and full bathrooms, equipped with everything necessary for your comfort during the stay.",
+        "details": [
+          {
+            "icon": "🛁",
+            "text": "7 full bathrooms in the house"
+          },
+          {
+            "icon": "🚿",
+            "text": "Showers and bathtub"
+          },
+          {
+            "icon": "🧼",
+            "text": "Amenities and soaps included"
+          },
+          {
+            "icon": "🪒",
+            "text": "Hair dryer available"
+          }
+        ]
+      },
+      "lavadero": {
+        "title": "Laundry & Technical Room",
+        "desc": "<strong style=\"color: var(--primary); display: block; margin-bottom: 8px;\">Important! These are two different rooms on the ground floor.</strong> One is the <strong>laundry room</strong> equipped for your clothes, and the other is the <strong>machine room</strong> (aerothermal, heaters, and electrical panels).",
+        "details": [
+          {
+            "icon": "🧺",
+            "text": "Laundry: Washer, iron, and drying"
+          },
+          {
+            "icon": "🧹",
+            "text": "Laundry: Vacuum and cleaning kit"
+          },
+          {
+            "icon": "⚙️",
+            "text": "Machines: Central aerothermal control"
+          },
+          {
+            "icon": "⚡",
+            "text": "Machines: Electrical panels"
+          }
+        ]
+      },
+      "climatizacion": {
+        "title": "Climate Control",
+        "desc": "Advanced aerothermal and AC system to ensure your thermal comfort all year round.",
+        "details": [
+          {
+            "icon": "🌡️",
+            "text": "Aerothermal and underfloor heating"
+          },
+          {
+            "icon": "❄️",
+            "text": "Individual AC (splits)"
+          },
+          {
+            "icon": "📱",
+            "text": "Touch control in the living room"
+          },
+          {
+            "icon": "🌀",
+            "text": "Fans available"
+          }
+        ]
+      }
+    }
+  },
+  "exterior": {
+    "title": "Exterior",
+    "subtitle": "Spaces to enjoy, disconnect,\nand share unique moments outdoors.",
+    "sections": {
+      "piscina": {
+        "title": "Pool, Private Jacuzzi & Solarium",
+        "desc": "Immerse yourself in the exclusivity of our infinity pool and relax in our private jacuzzi with unlimited use. An oasis of peace with the best views.",
+        "details": [
+          {
+            "icon": "🌊",
+            "text": "Infinity pool (Available June 1st to September 30th)"
+          },
+          {
+            "icon": "🛁",
+            "text": "Private outdoor heated jacuzzi"
+          },
+          {
+            "icon": "☀️",
+            "text": "Panoramic solarium with designer loungers"
+          }
+        ]
+      },
+      "recreo": {
+        "title": "Alba's Recreation Area",
+        "desc": "An exclusive space for leisure and togetherness. Enjoy a game of foosball, relax by the fire, or share moments in our equipped private bar.",
+        "details": [
+          {
+            "icon": "⚽",
+            "text": "Professional foosball and game area"
+          },
+          {
+            "icon": "🔥",
+            "text": "Traditional wood-burning fireplace"
+          },
+          {
+            "icon": "🍹",
+            "text": "Full bar and sofa area"
+          }
+        ]
+      },
+      "parque_infantil": {
+        "title": "Private Playground",
+        "desc": "A magical corner designed for children's fun in a safe and natural environment. Fun guaranteed under adult supervision.",
+        "details": [
+          {
+            "icon": "🧸",
+            "text": "Swings, slides, and varied games"
+          },
+          {
+            "icon": "🛡️",
+            "text": "Safety rubber shock-absorbing floor"
+          },
+          {
+            "icon": "🌳",
+            "text": "Integrated into the garden with olive grove views"
+          }
+        ]
+      },
+      "exterior_gourmet": {
+        "title": "Exterior Gourmet",
+        "desc": "Enjoy the best outdoor gastronomy. Wood BBQ, rustic bar, and all equipment for a unique experience.",
+        "details": [
+          {
+            "icon": "🍖",
+            "text": "Large wood BBQ"
+          },
+          {
+            "icon": "🍷",
+            "text": "Chilled wine cellar and rustic bar"
+          },
+          {
+            "icon": "⚡",
+            "text": "Full outdoor appliances"
+          }
+        ]
+      },
+      "bano_ext": {
+        "title": "Outdoor Bathroom",
+        "desc": "Practical and convenient toilet next to the pool. Perfect for refreshing without entering the house.",
+        "details": [
+          {
+            "icon": "🚿",
+            "text": "Outdoor shower by the pool"
+          },
+          {
+            "icon": "🪣",
+            "text": "Washing and drying area"
+          },
+          {
+            "icon": "🧴",
+            "text": "Clean and well-equipped space"
+          }
+        ]
+      }
+    }
+  },
+  "exteriorGourmet": {
+    "title": "Exterior Gourmet",
+    "subtitle": "Exclusive outdoor dining experience",
+    "blocks": {
+      "cocina_ext": {
+        "title": "Outdoor Kitchen",
+        "desc": "Rustic bar equipped with Airfryer and various high-end coffee machines."
+      },
+      "pergola": {
+        "title": "Bioclimatic Pergola",
+        "desc": "Natural light and ventilation regulation. <span class=\"highlight-gourmet\">Smart opening and closing with remote (channels 1 & 2).</span>"
+      },
+      "barbacoa": {
+        "title": "Wood BBQ",
+        "desc": "Large professional wood BBQ, designed for spectacular grills and paellas."
+      },
+      "lenera": {
+        "title": "Wood Storage",
+        "desc": "Constant supply of local olive wood available for the BBQ and fireplace."
+      },
+      "iluminacion": {
+        "title": "Outdoor Lighting",
+        "desc": "Magical atmosphere with LED system and garlands. <span class=\"highlight-gourmet\">Outdoor switches are located at the kitchen entrance.</span>"
+      }
+    }
+  },
+  "comics": {
+    "title": "Reading Room",
+    "subtitle": "Discover the legends and adventures of La Villa de Alba.",
+    "readPdf": "Tap to read PDF",
+    "items": [
+      {
+        "title": "Alba and the Stones of Time",
+        "filename": "Alba_and_the_Stones_of_Time.pdf",
+        "icon": "sparkles"
+      },
+      {
+        "title": "Alba's Grand Adventure",
+        "filename": "Alba_s_Grand_Adventure.pdf",
+        "icon": "map"
+      },
+      {
+        "title": "Echoes of Montefrío",
+        "filename": "Echoes_of_Montefrío.pdf",
+        "icon": "ghost"
+      },
+      {
+        "title": "Historia de Montefrío",
+        "filename": "Comic_historiaMontefrio.pdf",
+        "icon": "book"
+      }
+    ]
+  },
+  "lastUpdate": "2026-04-16T17:09:15.488Z"
+}

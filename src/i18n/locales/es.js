@@ -1,0 +1,261 @@
+// src/i18n/locales/es.js
+export const es = {
+  nav: {
+    home: "Inicio",
+    house: "La Casa",
+    chat: "Chat",
+    tourism: "Turismo",
+    guide: "Guía"
+  },
+  home: {
+    hero: {
+      title: "La Guía de Alba",
+      subtitle: "Tu asistente durante la estancia",
+      image: "/images/(RESUMEN CASA)/HEROes.png"
+    },
+    greeting: {
+      morning: "¡Buenos días!",
+      afternoon: "¡Buenas tardes!",
+      night: "¡Buenas noches!",
+      welcome: "Bienvenidos a la Villa de Alba"
+    },
+    grid: {
+      house: "La Casa",
+      house_desc: "Zonas y comodidades",
+      guide: "Guía",
+      guide_desc: "WiFi y normas",
+      tourism: "Turismo",
+      tourism_desc: "Qué ver y hacer",
+      chat: "Pregunta a Alba",
+      chat_desc: "Tu asistente IA"
+    }
+  },
+  casa: {
+    title: "La Casa",
+    subtitle: "Un refugio diseñado para reunir momentos,\ndonde cada espacio invita al descanso y disfrute.",
+    interior: "Interior",
+    exterior: "Exterior",
+    exterior_gourmet: "EXTERIOR GOURMET",
+    labels: {
+      new: "NUEVO",
+      photos: "fotos",
+      open_section: "Ver 3 zonas"
+    },
+    subtitles: {
+      salon: "Con chimenea y Smart TV",
+      cocina: "Equipada y con lavavajillas",
+      dormitorios: "8 habitaciones de lujo",
+      banos: "Baños completos con ducha",
+      lavadero: "Lavadora y secadora",
+      climatizacion: "Aerotermia y suelo radiante",
+      piscina: "Con cascada y jacuzzi",
+      recreo: "Futbolín y zona de estar",
+      parque_infantil: "Columpios y zona de juegos",
+      exterior_gourmet: "Barbacoa y cocina exterior",
+      bano_ext: "Baño junto a la piscina"
+    }
+  },
+  guia: {
+    sections: {
+      arrival: "LLEGADA",
+      connectivity: "CONTACTO Y WIFI",
+      usage: "SERVICIOS Y USO",
+      checkout: "FIN DE ESTANCIA",
+      general: "GENERAL",
+      safety: "NORMAS Y SEGURIDAD"
+    },
+    items: {
+      wifi: "WIFI",
+      directions: "CÓMO LLEGAR",
+      checkin: "CHECK-IN / LLEGADA",
+      checkout: "ANTES DE IRTE",
+      emergency: "TELÉFONOS ÚTILES",
+      rules: "NORMAS GENERALES",
+      rulesNoise: "CONVIVENCIA Y RUIDO",
+      responsible: "USO RESPONSABLE",
+      waste: "RESIDUOS Y BASURA",
+      safety: "SEGURIDAD Y CHIMENEA",
+      inventory: "EQUIPAMIENTO",
+      charger: "CARGADOR COCHE ELÉCTRICO"
+    },
+    subtitles: {
+      wifi: "Red y contraseña",
+      directions: "Acceso y mapa",
+      checkin: "Horarios y llaves",
+      checkout: "Checklist de salida",
+      emergency: "Host y emergencias",
+      rules: "Convivencia",
+      responsible: "Energía y agua",
+      waste: "Gestión de desechos",
+      safety: "Leña y prevención",
+      inventory: "Manuales y utensilios",
+      charger: "Instrucciones carga VE"
+    }
+  },
+  turismo: {
+    title: "Turismo y Comida",
+    subtitle: "Descubre rincones mágicos y vive experiencias inolvidables en Montefrío.",
+    categories: {
+      dining: "Restaurantes y Bares",
+      shops: "Supermercados y Tiendas",
+      monuments: "Monumentos",
+      viewpoints: "Miradores",
+      hiking: "Rutas de Senderismo",
+      activities: "Actividades Cercanas"
+    },
+    hikingSubtitle: "Explora los senderos naturales que rodean Montefrío.",
+    actions: {
+      viewRoute: "VER RUTA EN WIKILOC",
+      viewLocation: "VER UBICACIÓN EXACTA",
+      openMaps: "ABRIR EN GOOGLE MAPS",
+      readNow: "LEER AHORA (ESP)"
+    },
+    labels: {
+      distance: "Distancia",
+      difficulty: "Dificultad",
+      time: "Tiempo",
+      whatToSee: "QUÉ VISITAR",
+      recommendation: "RECOMENDACIÓN",
+      topRecommended: "TOP RECOMENDACIÓN",
+      extraContent: "CONTENIDO EXTRA (ESP)",
+      newComic: "✦ NUEVO CÓMIC (ESP)"
+    }
+  },
+  modal: {
+    copy: "Toca para copiar",
+    callToHost: "Llamar al anfitrión",
+    googleMaps: "VER EN GOOGLE MAPS",
+    copied: "Copiado",
+    labels: {
+      wifiNet: "Red WiFi",
+      wifiPass: "Contraseña",
+      wifiQuick: "Conexión rápida",
+      wifiNote: "Mejor señal en interiores. Puede ser más débil en zonas exteriores alejadas.",
+      address: "DIRECCIÓN",
+      schedule: "Horario",
+      keys: "Llaves",
+      deposit: "Fianza",
+      checkoutTitle: "Antes de irte",
+      systems: "Sistemas",
+      closing: "Cierre",
+      capacity: "Aforo máximo",
+      quietHours: "Horario de silencio",
+      smoking: "Prohibido fumar",
+      pets: "Mascotas",
+      events: "EVENTOS",
+      host: "ANFITRIÓN",
+      emergency: "EMERGENCIAS",
+      emergencia_sanitaria: "URGENCIAS SANITARIAS",
+      centro_salud: "CENTRO DE SALUD",
+      hospital: "HOSPITAL",
+      water: "Agua",
+      electricity: "Electricidad",
+      aerothermal: "Aerotermia",
+      toilets: "Inodoros",
+      shortTermTrash: "Depósito provisional",
+      longTermTrash: "Vaciado final",
+      ashes: "Cenizas chimenea",
+      wood: "Leña",
+      glassDoor: "Puerta de cristal",
+      chimneyDraft: "Tiro",
+      supervision: "Vigilancia",
+      poolSafety: "Piscina y Jacuzzi",
+      extinguishers: "Extintores",
+      tv: "Televisión",
+      kitchenInt: "Cocina Interior",
+      kitchenExt: "Cocina Exterior",
+      bathrooms: "Baños",
+      charger: "Cargador Coche Eléctrico",
+      chargerOperation: "Funcionamiento",
+      chargerCables: "Cables de carga",
+      restorePower: "Restaurar luz",
+      reminders: "Recordatorios",
+      // Detailed article content
+      directionsSteps: [
+        "La casa se encuentra en la carretera que va de Montefrío hacia Granada (KM 5).",
+        "<b>Cartel en la entrada:</b> Verás un cartel de 'La Villa de Alba' en el camino, justo a pie de carretera.",
+        "<b>Acceso privado:</b> La distancia desde la carretera hasta la entrada de la casa es de 300 metros.",
+        "<b>Bajando el camino:</b> Te encontrarás con una señal de 'Calle sin salida', sigue bajando, vas por el buen camino.",
+        "<b>Llegada:</b> Al final del camino encontrarás la entrada principal y la zona de parking."
+      ],
+      checkinSchedule: "El check-in oficial es a partir de las 16:00.",
+      checkinKeys: "Se encuentran en el cajetín de seguridad.",
+      checkinKeysSub: "Introduce el código que te enviamos el día de llegada",
+      checkinDeposit: "Fianza de 300 €",
+      checkinDepositSub: "Asegúrate de haber resuelto los trámites necesarios y el registro de viajeros.",
+      checkinNote: "Asegúrate de cerrar bien el cajetín de llaves después de cogerlas y dejar la tapa protectora bajada.",
+      checkoutSchedule: "El check-out debe realizarse antes de las 10:00.",
+      checkoutScheduleSub: "Si la casa está disponible, podemos adaptar el horario de salida hasta las 16:00 máximo.",
+      checkoutKeys: "Deposita las llaves de nuevo en el cajetín de seguridad.",
+      checkoutSystems: "Apaga luces y sistemas de climatización.",
+      checkoutClosing: "Cierra todas las ventanas de la vivienda.",
+      checkoutClosingSub: "Y cerciórate de cerrar la puerta principal con llave",
+      checkoutNote: "Te recomendamos revisar todas las habitaciones por si has olvidado alguna pertenencia personal.",
+      emergencyHostSub: "Disponible para resolver cualquier incidencia",
+      emergencyGeneral: "Emergencias de carácter general",
+      emergencyHealth: "Asistencia médica inmediata",
+      emergencyLocalHealth: "Atención primaria y urgencias locales",
+      emergencyHospital: "Hospital general de referencia (Granada)",
+      rulesCapacitySub: "No se permiten visitas externas no registradas",
+      rulesQuietSub: "De 23:00 a 08:00 (El sonido viaja lejos en el campo)",
+      rulesEvents: "No se permiten eventos ni celebraciones ruidosas",
+      rulesSmokingSub: "Exclusivamente en zonas exteriores (Usa los ceniceros)",
+      rulesPets: "No se admiten mascotas en la propiedad",
+      rulesNote: "El incumplimiento puede suponer la resolución de la reserva y pérdida de la fianza.",
+      responsibleWaterSub: "Uso racional en duchas y grifos (RECURSOS LIMITADOS)",
+      responsibleElectricity: "Apaga luces y climatización al salir de las estancias.",
+      responsibleAero: "Mantén puertas y ventanas cerradas cuando esté activa.",
+      responsibleAeroSub: "Temperatura ideal: 21-23°C constante. No fuerces extremos.",
+      responsibleToilets: "No tires toallitas ni higiene femenina al inodoro.",
+      responsibleToiletsSub: "Usa siempre la papelera del baño",
+      responsibleNote: "Un uso eficiente de la aerotermia ahorra energía y garantiza tu confort.",
+      trashProvisionalSub: "Contenedor marrón en la entrada. Úsalo a diario.",
+      trashFinalSub: "Contenedor grande verde rural junto a la carretera (150m subiendo).",
+      trashAshesSub: "Jamás tires cenizas calientes. Mínimo 24h enfriando.",
+      trashNote: "Al terminar, no dejes bolsas en el marrón. Llévalas al verde del carril.",
+      safetyWoodSub: "Usa solo la leña proporcionada. No quemes plásticos ni restos.",
+      safetyDoorSub: "Mantenla cerrada durante el uso. Evita chispas.",
+      safetyDraftSub: "Abre el tiro antes de encender. Usa pastillas de encendido.",
+      safetySupervision: "Nunca dejes el fuego sin supervisión o al irte a dormir.",
+      safetyPoolSub: "Menores siempre bajo supervisión de un adulto.",
+      safetyExtinguishers: "Disponibles en el pasillo principal y la cocina.",
+      safetyEmergency: "En caso de emergencia: llama al 112 inmediatamente.",
+      inventoryTvSub: "Fire TV con Movistar Plus. Cierra sesión en tus Apps personales antes de irte.",
+      inventoryKitchenSub: "Aprovecha las guías visuales de los cajones para los electrodomésticos.",
+      inventoryExteriorSub: "Barbacoa de leña, freidora de aire y máquinas de café.",
+      inventoryBathroomsSub: "Secador de pelo, toallas y gel en todos los baños.",
+      inventoryNote: "📝 TRAER DE CASA: Aceite, sal y pastillas de encendido (No incluidos).",
+      chargerOpSub: "No regula automáticamente la potencia. Cuidado con el consumo simultáneo.",
+      chargerDanger: "El uso con AC u horno puede cortar el suministro eléctrico.",
+      chargerCablesSub: "<b>✅ Schuko:</b> Recomendado con otros aparatos.<br><b>⚠️ Tipo 2:</b> Evitar con consumos elevados.",
+      chargerRestoreSub: "Interruptor a la izquierda del frigorífico exterior.",
+      chargerRemindersSub: "Traer cable propio. Se recomienda la carga nocturna."
+    },
+    footerNotes: {
+      general: "Agradecemos tu colaboración para mantener la finca y el entorno limpios.",
+      responsible: "Cuidar el entorno garantiza que la finca siga siendo un lugar único.",
+      rules: "¿Dudas? Consúltanos — siempre preferimos hablar antes de que haya un problema."
+    }
+  },
+  common: {
+    back: "Volver",
+    close: "Cerrar",
+    seeMore: "Ver más",
+    notAvailable: "No disponible",
+    infoAndEquipment: "Información y equipamiento"
+  },
+  chat: {
+    welcome: "¡Hola! Soy tu asistente virtual de La Villa de Alba. ¿En qué puedo ayudarte hoy?",
+    placeholder: "Escribe tu duda aquí...",
+    typing: "Asistente está escribiendo...",
+    error: "Ha habido un problema al conectar con el asistente. Por favor, inténtalo de nuevo más tarde.",
+    online: "EN LÍNEA",
+    send: "Enviar",
+    suggestions: {
+      wifi: "¿Cuál es la clave del WiFi?",
+      checkout: "¿A qué hora es el check-out?",
+      directions: "¿Cómo llego a la casa?",
+      eat: "¿Qué hay para comer cerca?"
+    }
+  }
+};

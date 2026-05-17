@@ -1,0 +1,261 @@
+// src/i18n/locales/fr.js
+export const fr = {
+  nav: {
+    home: "Accueil",
+    house: "La Maison",
+    chat: "Chat",
+    tourism: "Tourisme",
+    guide: "Guide"
+  },
+  home: {
+    hero: {
+      title: "Le Guide d'Alba",
+      subtitle: "Votre assistant pendant votre séjour",
+      image: "/images/(RESUMEN CASA)/HEROfr.png"
+    },
+    greeting: {
+      morning: "Bonjour !",
+      afternoon: "Bon après-midi !",
+      night: "Bonsoir !",
+      welcome: "Bienvenue à la Villa de Alba"
+    },
+    grid: {
+      house: "La Maison",
+      house_desc: "Zones et équipements",
+      guide: "Guide",
+      guide_desc: "WiFi et règles",
+      tourism: "Tourisme",
+      tourism_desc: "À voir et à faire",
+      chat: "Demandez à Alba",
+      chat_desc: "Votre assistant IA"
+    }
+  },
+  casa: {
+    title: "La Maison",
+    subtitle: "Un refuge conçu pour rassembler les moments,\noù chaque espace invite au repos et au plaisir.",
+    interior: "Intérieur",
+    exterior: "Extérieur",
+    exterior_gourmet: "EXTÉRIEUR GOURMET",
+    labels: {
+      new: "NOUVEAU",
+      photos: "photos",
+      open_section: "Voir 3 zones"
+    },
+    subtitles: {
+      salon: "Avec cheminée et Smart TV",
+      cocina: "Équipée avec lave-vaisselle",
+      dormitorios: "8 chambres de luxe",
+      banos: "Salles de bain avec douche",
+      lavadero: "Lave-linge et sèche-linge",
+      climatizacion: "Aérothermie et sol chauffant",
+      piscina: "Avec cascade et jacuzzi",
+      recreo: "Baby-foot et coin salon",
+      parque_infantil: "Balançoires et aire de jeux",
+      exterior_gourmet: "Barbecue et cuisine d'été",
+      bano_ext: "Salle de bain près de la piscine"
+    }
+  },
+  guia: {
+    sections: {
+      contact: "CONTACT",
+      services: "SERVICES ET UTILISATION",
+      checkout: "FIN DE SÉJOUR",
+      general: "GÉNÉRAL",
+      safety: "SÉCURITÉ ET RÈGLES"
+    },
+    items: {
+      wifi: "WIFI",
+      directions: "COMMENT S'Y RENDRE",
+      checkin: "CHECK-IN / ARRIVÉE",
+      checkout: "AVANT DE PARTIR",
+      emergency: "NUMÉROS UTILES",
+      rules: "RÈGLES DE LA MAISON",
+      rulesNoise: "COHABITATION ET BRUIT",
+      responsible: "USAGE RESPONSABLE",
+      waste: "DÉCHETS ET RECYCLAGE",
+      safety: "SÉCURITÉ ET CHEMINÉE",
+      inventory: "ÉQUIPEMENT",
+      charger: "CHARGEUR VOITURE ÉLECTRIQUE"
+    },
+    subtitles: {
+      wifi: "Réseau et mot de passe",
+      directions: "Accès et carte",
+      checkin: "Horaires et clés",
+      checkout: "Checklist de départ",
+      emergency: "Hôte et urgences",
+      rules: "Vivre ensemble",
+      responsible: "Énergie et eau",
+      waste: "Gestion des déchets",
+      safety: "Bois et prévention",
+      inventory: "Manuels et ustensiles",
+      charger: "Instructions de charge VE"
+    }
+  },
+  turismo: {
+    title: "Tourisme et Gastronomie",
+    subtitle: "Découvrez des coins magiques et vivez des expériences inoubliables à Montefrío.",
+    categories: {
+      dining: "Restaurants & Bars",
+      shops: "Supermarchés & Boutiques",
+      monuments: "Monuments",
+      viewpoints: "Belvédères",
+      hiking: "Randonnée",
+      activities: "Activités Proches"
+    },
+    hikingSubtitle: "Explorez les sentiers naturels autour de Montefrío.",
+    actions: {
+      viewRoute: "VOIR RUTE SUR WIKILOC",
+      viewLocation: "VOIR L'EMPLACEMENT EXACT",
+      openMaps: "OUVRIR DANS GOOGLE MAPS",
+      readNow: "LIRE MAINTENANT (ESP)"
+    },
+    labels: {
+      distance: "Distance",
+      difficulty: "Difficulté",
+      time: "Temps",
+      whatToSee: "À VISITER",
+      recommendation: "RECOMMANDATION",
+      topRecommended: "TOP RECOMMANDATION",
+      extraContent: "CONTENU EXTRA (ESP)",
+      newComic: "✦ NOUVEAU CÓMIC (ESP)"
+    }
+  },
+  modal: {
+    copy: "Appuyez pour copier",
+    callToHost: "Appeler l'hôte",
+    googleMaps: "VOIR SUR GOOGLE MAPS",
+    copied: "Copié",
+    labels: {
+      important: "Important !",
+      wifiNet: "Réseau WiFi",
+      wifiPass: "Mot de passe",
+      wifiQuick: "Connexion rapide",
+      wifiNote: "Meilleur signal à l'intérieur. Peut être plus faible dans les zones extérieures éloignées.",
+      address: "ADRESSE",
+      schedule: "Horaires",
+      keys: "Clés",
+      deposit: "Caution",
+      checkoutTitle: "Avant de partir",
+      systems: "Systèmes",
+      closing: "Fermeture",
+      capacity: "Capacité maximale",
+      quietHours: "Heures de silence",
+      smoking: "Interdit de fumer",
+      pets: "Animaux domestiques",
+      events: "ÉVÉNEMENTS",
+      host: "HÔTE",
+      emergency: "URGENCES",
+      emergencia_sanitaria: "URGENCE SANITAIRE",
+      centro_salud: "CENTRE DE SANTÉ",
+      hospital: "HÔPITAL",
+      water: "Eau",
+      electricity: "Électricité",
+      aerothermal: "Aérothermie",
+      toilets: "Toilettes",
+      shortTermTrash: "Dépôt provisoire",
+      longTermTrash: "Évacuation finale",
+      ashes: "Cendres de cheminée",
+      wood: "Bois de chauffage",
+      glassDoor: "Porte vitrée",
+      chimneyDraft: "Tirage",
+      supervision: "Supervision",
+      poolSafety: "Piscine & Jacuzzi",
+      extinguishers: "Extincteurs",
+      tv: "Télévision",
+      kitchenInt: "Cuisine Intérieure",
+      kitchenExt: "Cuisine Extérieure",
+      bathrooms: "Salles de bain",
+      charger: "Chargeur Voiture Électrique",
+      chargerOperation: "Fonctionnement",
+      chargerCables: "Câbles de charge",
+      restorePower: "Rétablir le courant",
+      reminders: "Rappels",
+      // Detailed article content
+      directionsSteps: [
+        "La maison se trouve sur la route de Montefrío vers Grenade (KM 5).",
+        "<b>Panneau à l'entrée :</b> Vous verrez un panneau 'La Villa de Alba' sur le chemin, juste au bord de la route.",
+        "<b>Accès privé :</b> La distance entre la route et l'entrée de la maison est de 300 mètres.",
+        "<b>En descendant le chemin :</b> Vous trouverez un panneau 'Impasse', continuez à descendre, vous êtes sur la bonne voie.",
+        "<b>Arrivée :</b> Au bout du chemin, vous trouverez l'entrée principale et la zone de parking."
+      ],
+      checkinSchedule: "Le check-in officiel est à partir de 16h00.",
+      checkinKeys: "Elles se trouvent dans le boîtier à clés sécurisé.",
+      checkinKeysSub: "Entrez le code que nous vous avons envoyé le jour de votre arrivée.",
+      checkinDeposit: "Caution de 300 €",
+      checkinDepositSub: "Assurez-vous d'avoir rempli les formalités nécessaires et l'enregistrement des voyageurs.",
+      checkinNote: "Assurez-vous de bien refermer le boîtier à clés après les avoir prises et de rabaisser le couvercle de protection.",
+      checkoutSchedule: "Le check-out doit être effectué avant 10h00.",
+      checkoutScheduleSub: "Si la maison est disponible, nous pouvons adapter l'heure de départ jusqu'à 16h00 maximum.",
+      checkoutKeys: "Déposez à nouveau les clés dans le boîtier sécurisé.",
+      checkoutSystems: "Éteignez les lumières et les systèmes de climatisation.",
+      checkoutClosing: "Fermez toutes les fenêtres de la maison.",
+      checkoutClosingSub: "Et assurez-vous de fermer la porte principale à clé.",
+      checkoutNote: "Nous vous recommandons de vérifier toutes les pièces au cas où vous auriez oublié des objets personnels.",
+      emergencyHostSub: "Disponible pour résoudre tout incident.",
+      emergencyGeneral: "Urgences générales",
+      emergencyHealth: "Assistance médicale immédiate",
+      emergencyLocalHealth: "Soins primaires et urgences locales",
+      emergencyHospital: "Hôpital général de référence (Grenade)",
+      rulesCapacitySub: "Les visiteurs externes non enregistrés ne sont pas admis.",
+      rulesQuietSub: "De 23h00 à 08h00 (Le son porte loin à la campagne).",
+      rulesEvents: "Les événements ou célébrations bruyantes ne sont pas autorisés.",
+      rulesSmokingSub: "Exclusivement dans les zones extérieures (Utilisez les cendriers).",
+      rulesPets: "Les animaux domestiques ne sont pas admis dans la propriété.",
+      rulesNote: "Le non-respect peut entraîner l'annulation de la réservation et la perte de la caution.",
+      responsibleWaterSub: "Usage rationnel des douches et des robinets (RESSOURCES LIMITÉES).",
+      responsibleElectricity: "Éteignez les lumières et la clim en quittant les pièces.",
+      responsibleAero: "Maintenez les portes et fenêtres fermées quand elle est active.",
+      responsibleAeroSub: "Température idéale : 21-23°C constante. Ne forcez pas les extrêmes.",
+      responsibleToilets: "Ne jetez pas de lingettes ni de produits d'hygiène féminine dans les toilettes.",
+      responsibleToiletsSub: "Utilisez toujours la poubelle de la salle de bain.",
+      responsibleNote: "Une utilisation efficace de l'aérothermie économise de l'énergie et garantit votre confort.",
+      trashProvisionalSub: "Contenedor marron à l'entrée du domaine. Utilisez-le quotidiennement.",
+      trashFinalSub: "Grand conteneur vert rural au bord de la route (à 150m en haut du chemin).",
+      trashAshesSub: "Ne jetez jamais de cendres chaudes dans le conteneur. Minimum 24h de refroidissement.",
+      trashNote: "À la fin du séjour, ne laissez pas de sacs dans le conteneur marron. Portez-les tous au conteneur vert.",
+      safetyWoodSub: "Utilisez uniquement le bois fourni. Ne brûlez pas de plastiques ou de déchets.",
+      safetyDoorSub: "Maintenez-la fermée pendant l'utilisation. Évitez les étincelles.",
+      safetyDraftSub: "Ouvrez le tirage avant d'allumer. Utilisez des allume-feux.",
+      safetySupervision: "Ne laissez jamais le feu sans surveillance ou en allant dormir.",
+      safetyPoolSub: "Mineurs toujours sous la surveillance d'un adulte.",
+      safetyExtinguishers: "Disponibles dans le couloir principal et la cuisine.",
+      safetyEmergency: "En cas d'urgence : appelez le 112 immédiatement.",
+      inventoryTvSub: "Fire TV avec Movistar Plus. Déconnectez-vous de vos applications personnelles avant de partir.",
+      inventoryKitchenSub: "Profitez des guides visuels dans les tiroirs pour les appareils électroménagers.",
+      inventoryExteriorSub: "Barbecue au bois, friteuse à air et machines à caché.",
+      inventoryBathroomsSub: "Sèche-cheveux, serviettes et gel dans toutes les salles de bain.",
+      inventoryNote: "📝 À APPORTER DE CHEZ VOUS : Huile, sel et allume-feux (Non inclus).",
+      chargerOpSub: "Ne régule pas automatiquement la puissance. Attention à la consommation simultanée.",
+      chargerDanger: "L'utilisation avec la clim ou le four peut couper l'alimentation électrique.",
+      chargerCablesSub: "<b>✅ Schuko :</b> Recommandé avec d'autres appareils.<br><b>⚠️ Type 2 :</b> À éviter avec des consommations élevées.",
+      chargerRestoreSub: "Interrupteur thermique à gauche du réfrigérateur extérieur.",
+      chargerRemindersSub: "Apportez votre propre câble compatible. Charge nocturne recommandée."
+    },
+    footerNotes: {
+      general: "Nous apprécions votre coopération pour garder le domaine et ses environs propres.",
+      responsible: "Prendre soin de l'environnement garantit que le domaine reste un lieu unique.",
+      rules: "Des questions ? Demandez-nous — nous préférons toujours parler avant qu'il y ait un problème."
+    }
+  },
+  common: {
+    back: "Retour",
+    close: "Fermer",
+    seeMore: "Voir plus",
+    notAvailable: "Pas disponible",
+    infoAndEquipment: "Informations et équipements"
+  },
+  chat: {
+    welcome: "Bonjour ! Je suis votre assistant virtuel de La Villa de Alba. Comment puis-je vous aider aujourd'hui ?",
+    placeholder: "Écrivez votre question ici...",
+    typing: "L'assistant écrit...",
+    error: "Un problème est survenu lors de la connexion à l'assistant. Veuillez réessayer plus tard.",
+    online: "EN LIGNE",
+    send: "Envoyer",
+    suggestions: {
+      wifi: "Quel est le mot de passe WiFi ?",
+      checkout: "À quelle heure est le départ ?",
+      directions: "Comment se rendre à la maison ?",
+      eat: "Où manger à proximité ?"
+    }
+  }
+};

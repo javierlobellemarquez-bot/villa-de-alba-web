@@ -1,0 +1,134 @@
+{
+  "images": {
+    "(RESUMEN CASA)": [
+      "/images/(RESUMEN CASA)/banos_Bano-exterior1.webp",
+      "/images/(RESUMEN CASA)/banos_Bano-exterior2.webp",
+      "/images/(RESUMEN CASA)/banos_Bano1.webp",
+      "/images/(RESUMEN CASA)/ChatGPT Image 30 mar 2026, 10_31_09.png",
+      "/images/(RESUMEN CASA)/cocina_695698b34e6bd.webp",
+      "/images/(RESUMEN CASA)/cocina_Cocina1.webp",
+      "/images/(RESUMEN CASA)/cocina_Cocina2.webp",
+      "/images/(RESUMEN CASA)/dormitorios_695698bdbc526.webp",
+      "/images/(RESUMEN CASA)/dormitorios_Dormitorio1-1.webp",
+      "/images/(RESUMEN CASA)/dormitorios_Dormitorio1-2.webp",
+      "/images/(RESUMEN CASA)/exterior_800310895.jpg",
+      "/images/(RESUMEN CASA)/exterior_Aerea-Pergola.webp",
+      "/images/(RESUMEN CASA)/exterior_Barra-Barbacoa.webp",
+      "/images/(RESUMEN CASA)/parque_infantil_697607188.jpg",
+      "/images/(RESUMEN CASA)/parque_infantil_800306925.jpg",
+      "/images/(RESUMEN CASA)/parque_infantil_800311894.jpg",
+      "/images/(RESUMEN CASA)/piscina_25024.jpg",
+      "/images/(RESUMEN CASA)/piscina_2f166031.webp",
+      "/images/(RESUMEN CASA)/piscina_695698cb48bc8.webp",
+      "/images/(RESUMEN CASA)/principal_ChatGPT Image 7 feb 2026, 10_39_46.png",
+      "/images/(RESUMEN CASA)/principal_ffff.JPG",
+      "/images/(RESUMEN CASA)/principal_villadealba.png",
+      "/images/(RESUMEN CASA)/recreo_elrecreodealba.webp",
+      "/images/(RESUMEN CASA)/recreo_elrecreodealba_y5iljw4u.webp",
+      "/images/(RESUMEN CASA)/recreo_Recreo4.webp",
+      "/images/(RESUMEN CASA)/Retrato ALBA.png",
+      "/images/(RESUMEN CASA)/salon_chimenea.webp",
+      "/images/(RESUMEN CASA)/salon_dddd.webp",
+      "/images/(RESUMEN CASA)/salon_salon-chimenea.webp",
+      "/images/(RESUMEN CASA)/Villa con vista aérea y logo.png"
+    ],
+    "banos": [
+      "/images/banos/Bano-exterior1.webp",
+      "/images/banos/Bano-exterior2.webp"
+    ],
+    "botones_hero": [
+      "/images/botones_hero/Boton_Guía.png",
+      "/images/botones_hero/Boton_La_Casa.png",
+      "/images/botones_hero/Boton_Pregunta_a_Alba.png",
+      "/images/botones_hero/Boton_Turismo.png"
+    ],
+    "branding": [
+      "/images/branding/hero.png",
+      "/images/branding/logo.png",
+      "/images/branding/logo_header.png",
+      "/images/branding/principal_ffff.jpg"
+    ],
+    "climatizacion": [
+      "/images/salon/dddd.webp"
+    ],
+    "cocina": [
+      "/images/cocina/Cocina1.webp",
+      "/images/cocina/Cocina2.webp",
+      "/images/cocina/Cocina3.webp"
+    ],
+    "dormitorios": [
+      "/images/dormitorios/695698bdbc526.webp",
+      "/images/dormitorios/Dormitorio1-1.webp",
+      "/images/dormitorios/Dormitorio1-2.webp",
+      "/images/dormitorios/Dormitorio2-1.webp",
+      "/images/dormitorios/Dormitorio2-2.webp",
+      "/images/dormitorios/Dormitorio3-1.webp",
+      "/images/dormitorios/Dormitorio3-2.webp",
+      "/images/dormitorios/Dormitorio4-1.webp",
+      "/images/dormitorios/Dormitorio4-2.webp",
+      "/images/dormitorios/Dormitorio5-1.webp",
+      "/images/dormitorios/Dormitorio5-2.webp",
+      "/images/dormitorios/Dormitorio6-1.webp",
+      "/images/dormitorios/Dormitorio6-2.webp",
+      "/images/dormitorios/Dormitorio7-1.webp",
+      "/images/dormitorios/Dormitorio7-2.webp",
+      "/images/dormitorios/Dormitorio8-1.webp",
+      "/images/dormitorios/Dormitorio8-2.webp"
+    ],
+    "exterior": [
+      "/images/exterior/800310895.jpg",
+      "/images/exterior/Aerea-Pergola.webp",
+      "/images/exterior/Barra-Barbacoa.webp",
+      "/images/exterior/Barra-Barbacoa1.webp",
+      "/images/exterior/Barra-Barbacoa2.webp",
+      "/images/exterior/Barra-Barbacoa3.webp",
+      "/images/exterior/Barra-Barbacoa4.webp",
+      "/images/exterior/casa.webp",
+      "/images/exterior/exterior.webp",
+      "/images/exterior/Lenera.jpg",
+      "/images/exterior/Parking.webp",
+      "/images/exterior/Parking1.webp",
+      "/images/exterior/Parking2.webp",
+      "/images/exterior/vista-aerea-entorno.webp"
+    ],
+    "banos_interior": [
+      "/images/banos/Bano1.webp",
+      "/images/banos/Bano2.webp",
+      "/images/banos/Bano3.webp",
+      "/images/banos/Bano4.webp",
+      "/images/banos/Bano5.webp"
+    ],
+    "lavadero": [
+      "/images/cocina/Lavadero.webp"
+    ],
+    "parque_infantil": [
+      "/images/parque_infantil/697607188.jpg",
+      "/images/parque_infantil/parque-infantil-privado1.webp",
+      "/images/parque_infantil/parque-infantil_30n4894w.webp"
+    ],
+    "piscina": [
+      "/images/piscina/25024.jpg",
+      "/images/piscina/aerea-piscina_vc5rec15.webp",
+      "/images/piscina/Aerea-Piscina1.webp",
+      "/images/piscina/Jacuzzi.webp",
+      "/images/piscina/piscina-cascada.webp",
+      "/images/piscina/piscina-hamacas.webp"
+    ],
+    "principal": [
+      "/images/principal/ChatGPT Image 7 feb 2026, 10_39_46.png",
+      "/images/principal/ffff.JPG",
+      "/images/principal/villadealba.png"
+    ],
+    "recreo": [
+      "/images/recreo/elrecreodealba.webp",
+      "/images/recreo/Recreo4.webp",
+      "/images/recreo/Recreo5.webp"
+    ],
+    "salon": [
+      "/images/salon/salon-comedor.webp",
+      "/images/salon/chimenea.webp",
+      "/images/salon/salon-chimenea.webp",
+      "/images/salon/Salon_mesa.webp"
+    ]
+  }
+}

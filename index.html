@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>La Villa de Alba</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <!-- PWA meta tags -->
+    <meta name="theme-color" content="#F5F1E8">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+</head>
+
+<body>
+    <div id="app">
+        <header class="app-header sticky">
+            <div class="header-brand">
+                <img src="/images/branding/principal_ffff.jpg" alt="Villa de Alba Logo" class="header-logo">
+            </div>
+            <div class="header-actions">
+                <div class="lang-selector">
+                    <span class="lang-btn active" data-lang="es">ES</span>
+                    <span class="lang-btn" data-lang="en">EN</span>
+                    <span class="lang-btn" data-lang="fr">FR</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dynamic Content -->
+        <main id="main-content" class="main-content">
+            <!-- Pages will be rendered here -->
+        </main>
+
+        <!-- App Shell: Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="#home" class="nav-item active" data-nav="home">
+                <i data-lucide="home"></i>
+                <span>Inicio</span>
+            </a>
+            <a href="#casa" class="nav-item" data-nav="casa">
+                <i data-lucide="layout"></i>
+                <span>La Casa</span>
+            </a>
+            <a href="#chat" class="nav-item chat-special" data-nav="chat">
+                <div class="chat-fab">
+                    <i data-lucide="message-circle"></i>
+                </div>
+                <span>Chat</span>
+            </a>
+            <a href="#turismo" class="nav-item" data-nav="turismo">
+                <i data-lucide="map-pin"></i>
+                <span>Turismo</span>
+            </a>
+            <a href="#guia" class="nav-item" data-nav="guia">
+                <i data-lucide="book-open"></i>
+                <span>Guía</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Script Entry -->
+    <script type="module" src="/src/main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

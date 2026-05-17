@@ -1,0 +1,56 @@
+# 💡 Guía de Alternativas: Agente Javier (Villa de Alba)
+
+Este documento resume las opciones para mejorar la estabilidad y capacidad de respuesta de tu asistente virtual, solucionando los errores de "interpretación" y los límites de créditos.
+
+---
+
+## 🔴 Opción Actual: OpenRouter Free
+*Modelo: `gpt-oss-120b:free`*
+
+*   **Límites:** 50 peticiones al día (totales por cuenta).
+*   **Capacidad real:** **~10 preguntas/día** (tu flujo hace 5 llamadas por pregunta).
+*   **Problemas:** Inestabilidad en el formato JSON y errores frecuentes al agotar la cuota rápidamente.
+
+---
+
+## 🟠 Opción 2: Modelos Alternativos en OpenRouter
+Si prefieres seguir en OpenRouter pero con modelos más robustos en lógica:
+
+| Modelo | ID para n8n | Fortaleza |
+| :--- | :--- | :--- |
+| **Llama 3.3 70B** | `meta-llama/llama-3.3-70b-instruct:free` | El más estable siguiendo reglas JSON. |
+| **DeepSeek R1** | `deepseek/deepseek-r1:free` | El mejor para "pensar" y razonar antes de responder. |
+| **Qwen 2.5 72B** | `qwen/qwen-2.5-72b-instruct:free` | Excelente para extraer datos de textos largos (RAG). |
+
+> [!WARNING]
+> **Nota:** El límite de 50 peticiones/día sigue siendo el mismo para todos estos modelos. Solo cambias inteligencia, no cantidad.
+
+---
+
+## 🟢 Opción 3: El Salto a Gemini 2.5 (Recomendado)
+*Usando la API directa de Google AI Studio.*
+
+| Modelo | peticiones/día | **Preguntas de huéspedes/día** | Uso ideal |
+| :--- | :--- | :--- | :--- |
+| **Gemini 2.5 Flash-Lite** | **1,000** | **~200 preguntas** | Clasificación, resolución y análisis. |
+| **Gemini 2.5 Flash** | **250** | **~50 preguntas** | Generación de la respuesta final (más natural). |
+
+### Ventajas de esta opción:
+*   **Capacidad masiva:** Pasas de 10 a 200 preguntas posibles al día.
+*   **Estabilidad Superior:** Estos modelos están diseñados para devolver JSON perfecto, eliminando el 90% de tus fallos actuales.
+*   **Coste:** 0 € (siempre que te mantengas en estos límites gratuitos).
+
+---
+
+## 🛠️ Mejoras Técnicas Sugeridas
+
+1.  **Activar "Auto-Fix":** En los nodos de *Output Parser*, permite que n8n arregle pequeños errores de formato del modelo.
+2.  **Híbrido de Modelos:** Usar **Flash-Lite** para la lógica interna (ahorrando créditos) y **Flash** para la respuesta final al cliente.
+3.  **API Directa:** Conectar n8n directamente a la API de Google elimina cortes de servicio de terceros.
+
+---
+
+### 🚀 ¿Cuál es el siguiente paso?
+Mi recomendación técnica es configurar una **API Key de Google** y mover el flujo a este sistema híbrido. Esto hará que el asistente sea profesional y fiable para la Villa de Alba.
+
+**¿Te ayudo a configurar una de las APIs en n8n ahora mismo?**
